@@ -9,7 +9,7 @@ This archive contains the following resources:
 ### **`sources`**
 The source code is built on the basis of a Git clone of https://github.com/crillab/pyxai
 
-- `sources/pyxai/pyxai/examples/Distillation/`: This directory contains the code related to the experiments done in the paper; the main file (main.py) is the one to be launched.
+- `sources/pyxai/pyxai/examples/Distillation/`: This directory contains the code related to the experiments done in the paper; the main file (`main.py`) is the one to be launched.
 - The main files to execute for all datasets are `run_all_default_DT.py` for default parameters or `run_all_optimised_DT.py` for optimized parameters.
 
 ### **`dataset`**
