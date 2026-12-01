@@ -106,3 +106,23 @@ python3 main.py -dataset=../datasets/cleveland_nominal_2_0 -types=True
 - **Note:** Running the code may yield different results for the retraining method due to the random selection of instances matching the classification rule that has been derived. The conclusions presented in the paper are not impacted by this variability.
 
   In contrast, the rectification approach is deterministic.
+
+---
+
+## Citation
+
+If you use this code, please cite our paper:
+
+> Gilles Audemard, Sylvie Coste-Marquis, Pierre Marquis, Mehdi Sabiri and Nicolas Szczepanski. *A Rectification-Based Approach for Distilling Boosted Trees into Decision Trees*. In Proceedings of the 23rd International Conference on Principles of Knowledge Representation and Reasoning (KR 2026), 2026. [doi:10.24963/kr.2026/76](https://doi.org/10.24963/kr.2026/76)
+
+A preprint version is also available on arXiv: [arXiv:2510.18615](https://arxiv.org/abs/2510.18615).
+
+```bibtex
+@inproceedings{AudemardCMSS26kr,
+  author    = {Gilles Audemard and Sylvie Coste{-}Marquis and Pierre Marquis and Mehdi Sabiri and Nicolas Szczepanski},
+  title     = {A Rectification-Based Approach for Distilling Boosted Trees into Decision Trees},
+  booktitle = {Proceedings of the 23rd International Conference on Principles of Knowledge Representation and Reasoning ({KR} 2026)},
+  year      = {2026},
+  doi       = {10.24963/kr.2026/76}
+}
+```
